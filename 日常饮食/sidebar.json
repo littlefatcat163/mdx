@@ -188,6 +188,20 @@
         "name": "水产",
         "children": [
             {
+                "path": "鱼",
+                "name": "鱼",
+                "children": [
+                    {
+                        "path": "清蒸鱼",
+                        "name": "清蒸鱼"
+                    },
+                    {
+                        "path": "煎鱼",
+                        "name": "煎鱼"
+                    }
+                ]
+            },
+            {
                 "path": "虾",
                 "name": "虾",
                 "children": [
@@ -250,6 +264,16 @@
             {
                 "path": "猪肝",
                 "name": "猪肝"
+            },
+            {
+                "path": "鸭",
+                "name": "鸭",
+                "children": [
+                    {
+                        "path": "啤酒鸭",
+                        "name": "啤酒鸭"
+                    }
+                ]
             }
         ]
     },
