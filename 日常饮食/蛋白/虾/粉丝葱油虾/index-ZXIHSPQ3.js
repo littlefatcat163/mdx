@@ -1,0 +1,10 @@
+import{useMDXComponents as l}from"@mdx-js/react";import{Alert as c,Text as a,Imgs as i}from"@m-context/ui";import{Fragment as p,jsx as t,jsxs as s}from"react/jsx-runtime";var m={title:"\u7C89\u4E1D\u8471\u6CB9\u867E",description:"\u7C89\u4E1D\u5438\u7EB3\u867E\u6C41\u4E0E\u8471\u6CB9\uFF0C\u4E00\u53E3\u867E\u914D\u4E00\u53E3\u7C89\u4E1D\uFF0C\u9C9C\u9999\u6E05\u723D\u3002",publishedAt:"2026\u5E7412\u670812\u65E5 \u661F\u671F\u516D 22:30:25",banner:"./assets/banner.webp",updatedAt:"2026\u5E7412\u670812\u65E5 \u661F\u671F\u516D 23:02:44"};function o(e){let n={h2:"h2",li:"li",ul:"ul",...l(),...e.components};return s(p,{children:[t(n.h2,{id:"\u70F9\u996A",children:"\u70F9\u996A"}),`
+`,t(c,{color:"success",variant:"soft",children:t(a,{bold:!0,children:"\u7C89\u4E1D\u3001\u5927\u867E\u3001\u8471\u82B1\u3001\u7EA2\u6912\u4E01\u3001\u8471\u6CB9\u3001\u849C\u84C9\u9171\u3001\u751F\u62BD\u3002"})}),`
+`,s(n.ul,{children:[`
+`,t(n.li,{children:"\u7C89\u4E1D\u6CE120\u5206\u949F\uFF0C\u714E\u77ED\uFF0C\u6CA5\u5E72\u6C34\u5206\uFF0C\u52A0\u5165\u751F\u62BD\u3001\u8471\u6CB9\u6405\u5300\uFF0C\u94FA\u5728\u76D8\u5B50\u5E95\u90E8\uFF1B"}),`
+`,t(n.li,{children:"\u5904\u7406\u867E\uFF0C\u53BB\u5934\uFF0C\u5BF9\u534A\u5207\u5F00\uFF1B"}),`
+`,t(n.li,{children:"\u867E\u6252\u5F00\uFF0C\u7ACB\u8D77\u6765\u6446\u5230\u7C89\u4E1D\u4E0A\uFF1B"}),`
+`,t(n.li,{children:"\u5927\u706B\u84B85\u5206\u949F\uFF0C\u53D6\u51FA\uFF1B"}),`
+`,t(n.li,{children:"\u52A0\u5165\u849C\u84C9\u9171\uFF0C\u6492\u4E0A\u8471\u82B1\u3001\u7EA2\u6912\u4E01\uFF0C\u6DCB\u70ED\u6CB9\uFF0C\u6FC0\u53D1\u8471\u9999\uFF0C\u5B8C\u6210\u3002"}),`
+`]}),`
+`,t(i,{col:5,list:[{src:"./assets/\u867E.webp",alt:"\u867E\u5BF9\u534A\u5207\u5F00"},{src:"./assets/\u5BF9\u534A\u5F00.webp",alt:"\u867E\u5BF9\u534A\u5F00"},{src:"./assets/\u7C89\u4E1D\u6253\u5E95.webp",alt:"\u7C89\u4E1D\u6253\u5E95"},{src:"./assets/\u84B8.webp",alt:"\u867E\u653E\u7C89\u4E1D\u4E0A\uFF0C\u5927\u706B\u84B85\u5206\u949F"},{src:"./assets/\u6DCB\u70ED\u6CB9.webp",alt:"\u6DCB\u70ED\u6CB9"}]})]})}function r(e={}){let{wrapper:n}={...l(),...e.components};return n?t(n,{...e,children:t(o,{...e})}):o(e)}export{r as default,m as frontmatter};

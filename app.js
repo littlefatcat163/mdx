@@ -1,1 +1,1 @@
-var app={ name: 'mdx', langs: [ 'zh-CN' ], base: '/mdx/', mode: 'prod' }
+var app={ name: 'mdx', langs: [ 'zh-CN' ], base: '/mdx/', mode: 'dev' }
